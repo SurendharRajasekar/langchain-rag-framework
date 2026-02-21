@@ -1,0 +1,7 @@
+Langchain is a framework for building LLM powered applications.
+RAG stands for Retrieval Augmented Generation.
+Embeddings convert text into numerical vectors
+america is known for being beautiful.
+cats are mammals
+Bananas are yellow.
+stock market fluctuates.
